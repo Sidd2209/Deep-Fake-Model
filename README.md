@@ -33,12 +33,6 @@ Both models have shown high accuracy in their respective tasks, demonstrating th
 - **Image Dataset**: The dataset which we used is “140k Real and Fake Faces” from Kaggle [[Image Dataset Link](https://www.kaggle.com/xhlulu/140k-real-and-fake-faces)]
 - **Audio Dataset**: The dataset which we used is "for-2sec.tar.gz" from York University [[Audio Dataset Link](https://www.eecs.yorku.ca/~bil/Datasets/)]
 
-## Contributors
-- [Shreyans Garg](https://github.com/ShreyansGarg)
-- [Mahua Singh](https://github.com/S-Mahua)
-- [Vishal Chaudhary](https://github.com/cvishal-19)
-- [Malabh Bakshi](https://github.com/Malabh)
-
 ## Deployment
 Both detectors are deployed on Streamlit, providing an easy-to-use web interface for real-time detection.
 - [Image](https://deepfake-detection-using-cnns.streamlit.app/)
